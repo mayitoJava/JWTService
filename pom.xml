@@ -9,9 +9,9 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>AVilchis</groupId>
-    <artifactId>ProgramacionNCapasNoviembre25ServiceSecurity</artifactId>
+    <artifactId>ProgramacionNCapasNoviembre25ServiceJWT</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>ProgramacionNCapasNoviembre25ServiceSecurity</name>
+    <name>ProgramacionNCapasNoviembre25ServiceJWT</name>
     <description>Demo project for Spring Boot</description>
     <url/>
     <licenses>
