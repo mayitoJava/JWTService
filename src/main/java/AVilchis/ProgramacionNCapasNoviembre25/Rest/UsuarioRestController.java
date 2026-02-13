@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("api/usuarios")
+@RequestMapping("api/Usuarios")
 public class UsuarioRestController {
 
     @Autowired
@@ -48,7 +48,7 @@ public class UsuarioRestController {
         @ApiResponse(responseCode = "400", description = "Algo marco error en la peticion"),
         @ApiResponse(responseCode = "404", description = "Usuario inexistente")
     })
-    @GetMapping("usuario/{IdUsuario}")
+    @GetMapping("Usuario/{IdUsuario}")
     public ResponseEntity getById(@PathVariable("IdUsuario") int IdUsuario) {
         Result result = usuarioJpaDAOImplementation.GetById(IdUsuario);
         return ResponseEntity.status(result.StatusCode).body(result);
