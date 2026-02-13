@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class JwtUtil {
-    private Key claveSecreta = Keys.hmacShaKeyFor("avengers203pokemoncharmander".getBytes());
+    private Key claveSecreta = Keys.hmacShaKeyFor("avengers203pokemoncharmander2026securekey".getBytes());
     
     public String generateToken(String email){
         return Jwts.builder()

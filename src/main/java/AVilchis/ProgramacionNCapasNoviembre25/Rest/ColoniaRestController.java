@@ -26,7 +26,7 @@ public class ColoniaRestController {
         @ApiResponse(responseCode = "204", description = "Exito pero no hay colonia"),
         @ApiResponse(responseCode = "200", description = "Exito se encontro la colonia")
     })
-    @GetMapping("municipio/{IdMunicipio")
+    @GetMapping("municipio/{IdMunicipio}")
     public ResponseEntity GetByMunicipio(@PathVariable("IdMunicipio") int IdMunicipio){
         Result result = coloniaJpaDAOImplementation.GetByMunicipio(IdMunicipio);
         return ResponseEntity.status(result.StatusCode).body(result);
